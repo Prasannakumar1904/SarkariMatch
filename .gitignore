@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+database/app.db
+uploads/*.pdf
+.env
